@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unicão PetStore — Amor e cuidado para seu pet</title>
+  <meta name="description" content="Unicão PetStore — Produtos e acessórios para cães, gatos e muito mais. Compre online com segurança e receba em casa." />
+  <meta property="og:title" content="Unicão PetStore" />
+  <meta property="og:description" content="Produtos e acessórios para pets — compre online!" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="assets/paw.svg">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container row between center">
+      <a href="/" class="brand">
+        <img src="assets/logo.svg" alt="Unicão PetStore" height="48" />
+      </a>
+      <nav class="menu">
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="actions">
+        <a id="whatsHeader" class="btn ghost" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="instaHeader" class="btn ghost" target="_blank" rel="noopener">Instagram</a>
+        <button id="openCart" class="btn primary">Carrinho <span id="cartCount" class="badge">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container grid2">
+      <div>
+        <h1>Amor e cuidado para seu pet 🐶🐱</h1>
+        <p>Produtos selecionados, preços justos e entrega rápida. A Unicão PetStore é a sua loja de confiança.</p>
+        <div class="cta">
+          <a href="#produtos" class="btn primary lg">Ver produtos</a>
+          <a href="#sobre" class="btn ghost lg">Conheça a Unicão</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/paw.svg" alt="Pata pet" />
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="produtos" class="products">
+      <h2>Nossos Produtos</h2>
+      <div id="productList" class="grid3"></div>
+    </section>
+
+    <section id="sobre" class="about">
+      <h2>Sobre a Unicão</h2>
+      <p>Somos apaixonados por animais e por entregar a melhor experiência de compra. Nosso foco é qualidade, segurança e um atendimento que faz você abanar o rabo de felicidade.</p>
+      <ul class="features">
+        <li>🎯 Seleção de produtos testados</li>
+        <li>⚡ Envio rápido</li>
+        <li>🛡️ Compra segura</li>
+        <li>💬 Suporte no WhatsApp</li>
+      </ul>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <p>Tem dúvidas? Fale com a gente!</p>
+      <div class="row wrap gap">
+        <a id="whatsBtn" class="btn primary">Chamar no WhatsApp</a>
+        <a id="instaBtn" class="btn ghost" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:contato@unicaopetstore.com.br" class="btn ghost">E-mail</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container row between wrap">
+      <p>© <span id="year"></span> Unicão PetStore • Todos os direitos reservados</p>
+      <a href="politica-privacidade.html">Política de Privacidade</a>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="drawer">
+    <div class="drawer-content">
+      <div class="drawer-header row between center">
+        <h3>Seu carrinho</h3>
+        <button class="icon-btn" id="closeCart" aria-label="Fechar carrinho">✕</button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="drawer-footer">
+        <div class="row between center">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">R$ 0,00</strong>
+        </div>
+        <button id="checkoutBtn" class="btn primary block">Finalizar pedido</button>
+        <p class="muted">Pagamento rápido via WhatsApp por enquanto. Integração com Mercado Pago pronta para instalar.</p>
+      </div>
+    </div>
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
